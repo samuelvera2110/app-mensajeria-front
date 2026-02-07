@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/login.css">
+    <title>Acceso a la App de Chat</title>
+</head>
+
+<body>
+    <section id="container">
+        <div class="container">
+            <div class="title">
+                <h3>Iniciar Sesión</h3>
+                <h4>Accede a tu cuenta para empezar a conversar con tus amigos.</h4>
+            </div>
+            <div id="error-message">
+                <h4 id="error-text"></h4>
+            </div>
+            <div class="form">
+                <form id="login" action="/" method="POST">
+                    <div class="box">
+                        <input id="username" type="text" name="username" class="input-fields"
+                            placeholder="Ingresa tu correo electrónico" required>
+                    </div>
+                    <div class="box">
+                        <input id="password" type="password" name="password" class="input-fields"
+                            placeholder="Ingresa tu contraseña" required>
+                        <button type="button" id="togglePassword" class="toggle-password">
+                            <i class="fas fa-eye-slash"></i>
+                        </button>
+                    </div>
+                    <div class="box">
+                        <input type="submit" class="input-btn" value="Acceder">
+                    </div>
+                    <div class="btn-links">
+                        <h3>¿Aún no tienes cuenta? <a href="signup.html">Regístrate aquí</a></h3>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="../dist/loginPage.bundle.js"></script>
+</body>
+
+</html>

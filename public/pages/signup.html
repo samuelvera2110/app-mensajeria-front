@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/signup.css">
+    <title>Formulario de Registro</title>
+</head>
+
+<body>
+    <section id="container">
+        <div class="container">
+            <div class="title">
+                <h3>Regístrate</h3>
+                <h4>¡Crea tu cuenta gratis y comienza a chatear con tus seres queridos!</h4>
+            </div>
+            <div id="error-message">
+                <h4 id="error-text"></h4>
+            </div>
+            <div class="form">
+                <form id="signup" onsubmit="return false;">
+                    <div class="box">
+                        <input id="firstname" type="text" name="first_name" class="input-fields"
+                            placeholder="Ingresa tu nombre" required>
+                    </div>
+                    <div class="box">
+                        <input id="lastname" type="text" name="last_name" class="input-fields"
+                            placeholder="Ingresa tu apellido" required>
+                    </div>
+                    <div class="box">
+                        <input id="username" type="text" name="username" class="input-fields"
+                            placeholder="Elige un nombre de usuario" required>
+                    </div>
+                    <div class="box">
+                        <input id="email" type="email" name="email" class="input-fields"
+                            placeholder="Ingresa tu correo electrónico" required>
+                    </div>
+                    <div class="box">
+                        <input id="phoneNumber" type="tel" name="phone_number" class="input-fields"
+                            placeholder="Ingresa tu número de teléfono" required>
+                    </div>
+                    <div class="box">
+                        <label for="profilePicture" class="profile-picture-label">
+                            <i class="fas fa-camera"></i> Subir Foto de Perfil
+                        </label>
+                        <input id="profilePicture" type="file" name="profilePicture" class="input-fields"
+                            accept="image/*" style="display: none;">
+                        <div id="preview-container" style="display: none; margin-top: 10px;">
+                            <img id="preview-image" src="#" alt="Vista Previa"
+                                style="max-width: 100px; max-height: 100px;">
+                        </div>
+                    </div>
+                    <div class="box">
+                        <input id="password" type="password" name="password" class="input-fields"
+                            placeholder="Crea una contraseña segura" required>
+                        <button type="button" id="togglePassword1" class="toggle-password">
+                            <i class="fas fa-eye-slash"></i>
+                        </button>
+                    </div>
+                    <div class="box">
+                        <input id="confirmPassword" type="password" name="confirm_password" class="input-fields"
+                            placeholder="Confirma tu contraseña" required>
+                        <button type="button" id="togglePassword2" class="toggle-password">
+                            <i class="fas fa-eye-slash"></i>
+                        </button>
+                    </div>
+                    <div class="box">
+                        <input type="submit" class="input-btn" value="Crear Cuenta">
+                    </div>
+                    <div class="btn-links">
+                        <h3>¿Ya tienes una cuenta? <a href="login.html">Inicia Sesión</a></h3>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="../dist/signupPage.bundle.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <title>Página de Chats</title>
+</head>
+
+<body>
+    <section id="container">
+        <div class="chat-box">
+            <div class="chat-description-container">
+                <input type="checkbox" id="chek">
+                <div class="chat-container">
+                    <div class="chat-head">
+                        <label for="chek"><img id="chek-now" src=""></label>
+                        <button class="icon-btn logout-btn"><i class="fa fa-sign-out"></i>Cerrar Sesión</button>
+                    </div>
+                </div>
+                <div class="chat-search">
+                    <form id="get-user" action="/" method="POST">
+                        <button type="submit" class="search-btn"><i class="fa fa-search"></i></button>
+                        <input type="text" class="search" id="auto-search-user" name="search" placeholder="Buscar o iniciar un nuevo chat...">
+                    </form>
+                </div>
+                <div class="chat-description">
+                    <div id="search-results-container" class="chat-details"></div>
+                </div>
+                <div class="chat-modal-container">
+                    <div class="chat-modal">
+                        <div class="profile-heading">
+                            <div class="profile-head">
+                                <label for="chek"><img id="chek-now" src="../chat-images/left-arrow.png" style="filter: invert(100%) sepia(0%) saturate(7466%) hue-rotate(50deg) brightness(114%) contrast(98%);"></label>
+                                <h3>Perfil</h3>
+                            </div>
+                        </div>
+                        <div class="profile-image">
+                            <div class="profile-image-con">
+                                <img src="">
+                            </div>
+                        </div>
+                        <div class="profile-name">
+                            <div class="profile-name-details">
+                                <h4>Tu nombre</h4>
+                                <div class="title-details">
+                                    <h3>Eze Moses John</h3>
+                                    <div class="title-details-img">
+                                        <button class="icon-btn"><img src="../chat-images/pencil.png"
+                                                style="filter: invert(51%) sepia(2%) saturate(111%) hue-rotate(318deg) brightness(99%) contrast(78%);"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="profile-name">
+                            <div class="profile-name-details">
+                                <h4>Acerca de</h4>
+                                <div class="title-details">
+                                    <h3>Fourteen 36</h3>
+                                    <div class="title-details-img">
+                                        <button class="icon-btn"><img src="../chat-images/pencil.png"
+                                                style="filter: invert(51%) sepia(2%) saturate(111%) hue-rotate(318deg) brightness(99%) contrast(78%);"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-messages-container">
+                <input type="checkbox" id="message-toggle">
+                <div class="message-head">
+                    <div class="friend-details">
+                        <button class="back-to-search mobile-only" style="display: none;">
+                            <i class="fa fa-arrow-left"></i>
+                        </button>
+                        <label for="message-toggle"><img src=""></label>
+                        <div class="friend-contact">
+                            <h3></h3>
+                            <h4></h4>
+                        </div>
+                    </div>
+                    <div class="friend-name">
+                        <button class="icon-btn"><img src="../chat-images/camera.png"
+                                style="filter: invert(52%) sepia(11%) saturate(25%) hue-rotate(317deg) brightness(94%) contrast(82%);"></button>
+                        <button class="icon-btn"><img src="../chat-images/telephone.png"
+                                style="filter: invert(52%) sepia(11%) saturate(25%) hue-rotate(317deg) brightness(94%) contrast(82%);"></button>
+                        <button class="icon-btn"><img src="../chat-images/search-interface-symbol.png"
+                                style="filter: invert(52%) sepia(11%) saturate(25%) hue-rotate(317deg) brightness(94%) contrast(82%);"></button>
+                    </div>
+                </div>
+                <div class="chat-messages">
+                    <div id="chat-container"></div>
+                </div>
+                <div class="message-foot">
+                    <form action="." method="POST">
+                        <button type="button" class="icon-btn"><img id="add" src="../chat-images/add.png"
+                                style="filter: invert(52%) sepia(11%) saturate(25%) hue-rotate(317deg) brightness(94%) contrast(82%);"></button>
+                        <input type="text" name="message" id="send-message" placeholder="Escribe un mensaje">
+                        <button type="submit" id="submit"><i class="fa fa-send-o"></i></button>
+                    </form>
+                </div>
+                <div class="message-modal">
+                    <div class="message-heading">
+                        <label for="message-toggle"><img src="../chat-images/cancel.png"
+                                style="filter: invert(52%) sepia(11%) saturate(25%) hue-rotate(317deg) brightness(94%) contrast(82%);"></label>
+                        <h3>Información de contacto</h3>
+                    </div>
+                    <div class="message-image-details">
+                        <div class="img-con-details">
+                            <img src="">
+                        </div>
+                        <h3></h3>
+                        <h4></h4>
+
+                        <div class="message-icons">
+                            <div class="audio">
+                                <i class="fa fa-phone"></i>
+                                <h5>Llamada</h5>
+                            </div>
+                            <div class="video">
+                                <i class="fa fa-video-camera"></i>
+                                <h5>Vídeo</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="message-description">
+                        <h3>Acerca de</h3>
+                        <h4>💫Trabajo duro🏍️Conduzco📸Filmo🤩Entretiengo😋</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="../dist/chatPage.bundle.js"></script>
+    <script src="../dist/userService.bundle.js"></script>
+</body>
+
+</html>
